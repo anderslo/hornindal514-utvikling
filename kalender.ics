@@ -292,6 +292,21 @@ DESCRIPTION:Dørene opnar torsdag kl. 19\, og aldersgrensa er 18 år. Bille
 URL:https://norskkornolfestival.no/
 END:VEVENT
 BEGIN:VEVENT
+UID:skjema-20261208T131307@hornindal514-utvikling
+DTSTAMP:20261208T121307Z
+DTSTART:20261220T110000Z
+DTEND:20261220T133000Z
+SUMMARY:Julelunsj
+LOCATION:Kyrkjelydsstova
+DESCRIPTION:Ta ei lita pause i julestria\, og kom på julelunsj saman med o
+ ss siste søndagen før jul. Gratis buffet\, underhaldning og sosialt samv
+ ære. Ope for alle\, og du treng ikkje melde deg på.\nKvart år: siste s
+ øndagen før jul kvart år\nArrangør: Hornindal frivilligsentral og Kyrk
+ jelydsstova
+URL:https://www.volda.kommune.no/tenester/kultur-fritid-og-frivilligheit/ju
+ l-i-volda/20-desember-julelunsj-i-hornindal.206084.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:skjema-20261108T173404@hornindal514-utvikling
 DTSTAMP:20261108T163404Z
 DTSTART:20271015T180000Z
