@@ -168,25 +168,25 @@ URL:https://volda.kyrkja.no/Kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:bygdekino-julenissens-verksted-2026-12-08@hornindal514-utvikling
-DTSTAMP:20261124T215029Z
+DTSTAMP:20261209T050008Z
 DTSTART:20261208T170000Z
 SUMMARY:Bygdekino: Julenissens verksted
 LOCATION:Ljosvang\, Indre Hornindal
 DESCRIPTION:Animert familiefilm om jakta på verkstaden til julenissen\, me
  d kjende Thorbjørn Egner-songar. Norsk tale\, 1 t. 13 min.\, tillaten for
   alle. Billetten kostar 110 kr.
-URL:https://kinologg.kino.no/nettsalg/49122
+URL:https://hornindal514.no/kva-skjer.html
 END:VEVENT
 BEGIN:VEVENT
 UID:bygdekino-ebenezer-2026-12-08@hornindal514-utvikling
-DTSTAMP:20261124T215029Z
+DTSTAMP:20261209T050008Z
 DTSTART:20261208T190000Z
 SUMMARY:Bygdekino: Ebenezer
 LOCATION:Ljosvang\, Indre Hornindal
 DESCRIPTION:Johnny Depp spelar Ebenezer Scrooge i ei skummel utgåve av jul
  esoga til Charles Dickens. 1 t. 55 min.\, 12-årsgrense. Billetten kostar 
  130 kr.
-URL:https://kinologg.kino.no/nettsalg/49375
+URL:https://hornindal514.no/kva-skjer.html
 END:VEVENT
 BEGIN:VEVENT
 UID:julegudsteneste-2026-12-25@hornindal514-utvikling
@@ -249,13 +249,14 @@ URL:https://hornindalrundt.no/
 END:VEVENT
 BEGIN:VEVENT
 UID:hornindalsvatnet-maraton-2027@hornindal514-utvikling
-DTSTAMP:20261030T200000Z
-DTSTART;VALUE=DATE:20270731
-DTEND;VALUE=DATE:20270801
+DTSTAMP:20261209T050008Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
 SUMMARY:Hornindalsvatnet Maraton
 LOCATION:Grodås
-DESCRIPTION:Kvart år: laurdag i veke 30. Datoen er rekna ut frå tidlegare
-  år og er ikkje kunngjord enno. Sjekk hos arrangøren.
+DESCRIPTION:Løp langs Hornindalsvatnet sidan 1992\, med distansar heilt ne
+ d til minimaraton. Start kl. 10.40 for minimaraton\, kl. 11 for heilmarato
+ n\, kl. 11.30 for halvmaraton og kl. 12 for 10 km.
 URL:https://hornindalsvatnetmaraton.no/
 END:VEVENT
 BEGIN:VEVENT
