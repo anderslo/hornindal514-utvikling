@@ -168,25 +168,25 @@ URL:https://volda.kyrkja.no/Kalender
 END:VEVENT
 BEGIN:VEVENT
 UID:bygdekino-julenissens-verksted-2026-12-08@hornindal514-utvikling
-DTSTAMP:20261124T215029Z
+DTSTAMP:20261216T194755Z
 DTSTART:20261208T170000Z
 SUMMARY:Bygdekino: Julenissens verksted
 LOCATION:Ljosvang\, Indre Hornindal
 DESCRIPTION:Animert familiefilm om jakta på verkstaden til julenissen\, me
  d kjende Thorbjørn Egner-songar. Norsk tale\, 1 t. 13 min.\, tillaten for
   alle. Billetten kostar 110 kr.
-URL:https://kinologg.kino.no/nettsalg/49122
+URL:https://hornindal514.no/kva-skjer.html
 END:VEVENT
 BEGIN:VEVENT
 UID:bygdekino-ebenezer-2026-12-08@hornindal514-utvikling
-DTSTAMP:20261124T215029Z
+DTSTAMP:20261216T194755Z
 DTSTART:20261208T190000Z
 SUMMARY:Bygdekino: Ebenezer
 LOCATION:Ljosvang\, Indre Hornindal
 DESCRIPTION:Johnny Depp spelar Ebenezer Scrooge i ei skummel utgåve av jul
  esoga til Charles Dickens. 1 t. 55 min.\, 12-årsgrense. Billetten kostar 
  130 kr.
-URL:https://kinologg.kino.no/nettsalg/49375
+URL:https://hornindal514.no/kva-skjer.html
 END:VEVENT
 BEGIN:VEVENT
 UID:julegudsteneste-2026-12-25@hornindal514-utvikling
@@ -249,13 +249,13 @@ URL:https://hornindalrundt.no/
 END:VEVENT
 BEGIN:VEVENT
 UID:hornindalsvatnet-maraton-2027@hornindal514-utvikling
-DTSTAMP:20261030T200000Z
-DTSTART;VALUE=DATE:20270731
-DTEND;VALUE=DATE:20270801
+DTSTAMP:20261216T194755Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
 SUMMARY:Hornindalsvatnet Maraton
 LOCATION:Grodås
-DESCRIPTION:Kvart år: laurdag i veke 30. Datoen er rekna ut frå tidlegare
-  år og er ikkje kunngjord enno. Sjekk hos arrangøren.
+DESCRIPTION:Løp langs Hornindalsvatnet sidan 1992\, med distansar heilt ne
+ d til minimaraton.
 URL:https://hornindalsvatnetmaraton.no/
 END:VEVENT
 BEGIN:VEVENT
@@ -282,13 +282,15 @@ URL:https://hornindalsrokkenskyrace.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:kornolfestival-2027@hornindal514-utvikling
-DTSTAMP:20261113T221542Z
+DTSTAMP:20261216T194755Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271011
 SUMMARY:Norsk Kornølfestival
 LOCATION:Honndalshallen\, Hornindal
-DESCRIPTION:Dørene opnar torsdag kl. 19\, og aldersgrensa er 18 år. Bille
- ttar på nettsida til festivalen.
+DESCRIPTION:Dørene opnar torsdag kl. 19\, og aldersgrensa er 18 år. Freda
+ g opnar dørene kl. 17 og laurdag kl. 12\, og festivalmiddagen på Raftevo
+ ld Hotel er laurdag kl. 18.45 (eigen billett). Billettar på nettsida til 
+ festivalen.
 URL:https://norskkornolfestival.no/
 END:VEVENT
 BEGIN:VEVENT
