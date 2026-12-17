@@ -249,13 +249,14 @@ URL:https://hornindalrundt.no/
 END:VEVENT
 BEGIN:VEVENT
 UID:hornindalsvatnet-maraton-2027@hornindal514-utvikling
-DTSTAMP:20261216T194755Z
+DTSTAMP:20261217T000725Z
 DTSTART;VALUE=DATE:20270724
 DTEND;VALUE=DATE:20270725
 SUMMARY:Hornindalsvatnet Maraton
 LOCATION:Grodås
 DESCRIPTION:Løp langs Hornindalsvatnet sidan 1992\, med distansar heilt ne
- d til minimaraton.
+ d til minimaraton. Førebelse starttider: kl. 10.40 for minimaraton\, kl. 
+ 11 for heilmaraton\, kl. 11.30 for halvmaraton og kl. 12 for 10 km.
 URL:https://hornindalsvatnetmaraton.no/
 END:VEVENT
 BEGIN:VEVENT
