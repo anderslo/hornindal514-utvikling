@@ -226,6 +226,18 @@ DESCRIPTION:Hornindal Ungdomslag inviterer til quiz og dans. Quizen går kl
 URL:https://www.facebook.com/events/28803149556054677/
 END:VEVENT
 BEGIN:VEVENT
+UID:sesongopning-skisenteret-2027-01-01@hornindal514-utvikling
+DTSTAMP:20261230T050010Z
+DTSTART:20270101T110000Z
+DTEND:20270101T153000Z
+SUMMARY:Sesongopning i Hornindal Skisenter
+LOCATION:Hornindal Skisenter\, Holebakkane 206\, 6763 Hornindal
+DESCRIPTION:Rekrutten opnar\, og skiutleiga er open. Varmestova er open\, m
+ en utan servering denne dagen. 2. og 3. januar er det ope kl. 10.30-16.30.
+  Det er ikkje avgjort når T-trekket kan opne.
+URL:https://hornindalski.no/
+END:VEVENT
+BEGIN:VEVENT
 UID:17-mai-2027@hornindal514-utvikling
 DTSTAMP:20261030T200000Z
 DTSTART;VALUE=DATE:20270517
